@@ -31,3 +31,7 @@ The design was compiled and simulated using Icarus Verilog. The output waveforms
 
 ## Learning Outcome
 Practised RTL design, testbench creation, functional simulation and waveform analysis.
+## Simulation Waveform
+
+![Half Adder Simulation Waveform](half_adder_waveform.png)
+
